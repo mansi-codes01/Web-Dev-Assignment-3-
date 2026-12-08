@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio | Full Stack Developer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="/style.css" />
+</head>
+
+<body id="top">
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="logo">My Portfolio</a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero fade-in-section">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1 class="hero-greeting">Hi, I am</h1>
+          <p class="hero-role">Full Stack Developer</p>
+          <p class="hero-subtitle">Building modern web applications.</p>
+        </div>
+
+        <div class="hero-media">
+          <div class="avatar-frame" role="img" aria-label="Illustrated profile avatar">
+            <svg viewBox="0 0 240 240" class="avatar-svg" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="120" cy="120" r="120" fill="#d9ecff" />
+              <path d="M120 0 A120 120 0 0 1 120 240 Z" fill="#c3e1ff" />
+              <path d="M42 226 C48 176 80 156 120 156 C160 156 192 176 198 226 A120 120 0 0 1 42 226 Z" fill="#3b5b8c" />
+              <polygon points="104,158 136,158 120,214" fill="#ffffff" />
+              <polygon points="116,166 124,166 127,204 120,218 113,204" fill="#e87a64" />
+              <rect x="106" y="128" width="28" height="34" rx="10" fill="#f2b89c" />
+              <rect x="86" y="64" width="68" height="76" rx="34" fill="#f7c9b0" />
+              <path d="M84 96 C82 54 110 42 136 46 C152 48 158 64 156 92 C148 76 132 70 112 72 C98 74 90 82 84 96 Z" fill="#2b3a4a" />
+              <circle cx="106" cy="102" r="3.5" fill="#2b3a4a" />
+              <circle cx="134" cy="102" r="3.5" fill="#2b3a4a" />
+              <path d="M112 120 Q120 126 128 120" stroke="#b86b52" stroke-width="3" fill="none" stroke-linecap="round" />
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section fade-in-section">
+      <div class="container">
+        <h2 class="section-heading">About Me</h2>
+        <p>
+          Hello! My name is Mansi, and I am currently learning web development.
+          This is my first portfolio website where I showcase my passion for creating
+          interactive and responsive web pages. I am a student at KR Mangalam University,
+          pursuing a BCA degree, and I am deeply interested in technology and coding.
+          I love exploring new skills every day, and I always aim to improve my knowledge
+          in the field of web development. With a hardworking and consistent mindset,
+          I am determined to grow as a developer and build creative projects that
+          make a real impact.
+        </p>
+      </div>
+    </section>
+
+    <section id="skills" class="section fade-in-section">
+      <div class="container">
+        <h2 class="section-heading">My Skills</h2>
+        <div class="skills-grid">
+          <article class="skill-card">
+            <h3 class="skill-title">HTML</h3>
+            <p class="skill-level">Beginner</p>
+          </article>
+          <article class="skill-card">
+            <h3 class="skill-title">CSS</h3>
+            <p class="skill-level">Beginner</p>
+          </article>
+          <article class="skill-card">
+            <h3 class="skill-title">JavaScript</h3>
+            <p class="skill-level">Learning</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section fade-in-section">
+      <div class="container">
+        <h2 class="section-heading">My Projects</h2>
+        <div class="projects-grid">
+          <article class="project-card">
+            <h3 class="project-title">Project 1</h3>
+            <p class="project-desc">A simple HTML &amp; CSS webpage.</p>
+          </article>
+          <article class="project-card">
+            <h3 class="project-title">Project 2</h3>
+            <p class="project-desc">Another awesome mini project.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section fade-in-section">
+      <div class="container">
+        <h2 class="section-heading">Contact Me</h2>
+        <form class="contact-form" action="#" method="post">
+          <div class="form-group">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" placeholder="Enter your name" required />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required />
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" rows="4" placeholder="write your message" required></textarea>
+          </div>
+
+          <button type="submit" class="btn-submit">Send</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-bar">
+      <div class="container footer-inner">
+        <p class="copyright">&copy; 2026 Mansi. All rights reserved.</p>
+        <ul class="footer-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container back-to-top-wrap">
+      <a href="#top" class="back-to-top-btn">&uarr; Back to Top</a>
+    </div>
+  </footer>
+
+</body>
+</html>
